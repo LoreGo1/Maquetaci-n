@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url(/imagenes/fonfff.avif);
+    background-size: cover;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 28px;
+}
+
+.contenedor {
+    width: 90%;
+    margin: 40px auto;
+}
+
+table {
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 15px;
+}
+
+td {
+    background: transparent;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 5px 5px 15px gray;
+}
+
+td:hover {
+    background-color: white;
+    box-shadow: 8px 8px 20px black;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: 0.4s;
+}
+
+td:hover img {
+    border: 5px solid white;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.panoramica {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.ojitos {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.guacamaya {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.elefante {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.celdaver {
+    height: 480px;
+}
+
+.celdaver2 {
+    height: 480px;
+}
+
+.rayas {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.lion {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.mono {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.pancha {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
+.imgg {
+    width: 100%;
+    height: 100%;
+    overflow: hidden; 
+    position: relative; 
+}
+.imgg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
